@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Lantern — Real Black Friday Deals, Checked Today</title>
+<meta name="description" content="40 real Black Friday and Cyber Monday deals, each price-checked on 27 Nov 2026 with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">BLACK FRIDAY · 27 NOV 2026 · CYBER MONDAY 30 NOV</p>
+  <h1>Friday Lantern</h1>
+  <p class="tagline">Real Black Friday deals, checked today — with an honest verdict on each one.</p>
+  <p class="checked" id="checked-line"></p>
+</header>
+
+<section class="stats" id="stats" aria-label="Deal summary"></section>
+
+<section class="controls" aria-label="Search and filter deals">
+  <label>Search <input id="q" type="search" placeholder="Try “AirPods”, “OLED”, “Ninja”…"></label>
+  <label>Category <select id="category"></select></label>
+  <label>Store <select id="store"></select></label>
+  <label>Min. discount
+    <select id="min-discount">
+      <option value="">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="30">30% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+  </label>
+  <label>Sort by
+    <select id="sort">
+      <option value="best">Best deals first</option>
+      <option value="discount">Biggest % off</option>
+      <option value="saving">Biggest $ saving</option>
+      <option value="price-asc">Price: low to high</option>
+      <option value="price-desc">Price: high to low</option>
+    </select>
+  </label>
+  <label class="check"><input id="lows-only" type="checkbox"> Lowest-ever prices only</label>
+  <button id="clear" type="button">Clear filters</button>
+</section>
+
+<p class="count" id="count"></p>
+<main class="grid" id="deals"></main>
+
+<section class="method">
+  <h2>How we check a deal</h2>
+  <ol>
+    <li><b>Find it.</b> Each deal comes from a deals source that names the store and the price — 9to5Mac, MacRumors, AppleInsider, TechSpot, BeastCompare, ProductBible, PopSci, Mashable, DealNews, BeeBulletin, RetailShout, The Gadgeteer and Interfiction.</li>
+    <li><b>Read the price.</b> Every price on this page was read on 27 Nov 2026, 07:00 UTC, and the source is named on its card.</li>
+    <li><b>Judge it honestly.</b> “Lowest price ever” means a source tracked it as a record low. “Strong cut” means a big saving off the list price, with no record-low claim. “Modest cut” means a real but small saving. Where the “usual” price is a three-month average instead of a list price, the card says so.</li>
+    <li><b>Link it.</b> Every card links to the product at its store so you can check the live price before you buy — prices move fast on Black Friday.</li>
+  </ol>
+  <p>List prices are the maker's or store's reference price, not always what the item sold for yesterday. A 50%-off tag against a list price nobody paid is not the same as a record low — this page tells you which is which.</p>
+</section>
+
+<footer>
+  <p>Friday Lantern — an independent deal finder. Not affiliated with Amazon, Best Buy, Walmart, Target, or any brand listed. Prices checked 27 Nov 2026, 07:00 UTC; verify at the store before buying.</p>
+</footer>
+</body>
+</html>
