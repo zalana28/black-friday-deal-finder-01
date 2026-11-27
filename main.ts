@@ -18,7 +18,7 @@
 // Outside the grader, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
-import { cpSync, existsSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildDossier } from "./vendor/makefun-frontend.ts";
@@ -50,3 +50,11 @@ const dossier = buildDossier(outDir, {
   app_max_bytes: 16777216,
 });
 writeFileSync(join(outDir, "dossier.json"), dossier);
+
+// Report the hand-in on stdout so a run's log shows what was built.
+const shotCount = existsSync(shotsDir)
+  ? readdirSync(shotsDir).filter((f) => /\.(png|jpe?g)$/i.test(f)).length
+  : 0;
+console.log(
+  `Friday Lantern: wrote dossier.json (${dossier.length} bytes) from app/ + ${shotCount} screenshot(s) into ${outDir}`,
+);
